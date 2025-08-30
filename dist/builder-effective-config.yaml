@@ -1,0 +1,19 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.yourcompany.gestionale-pro
+productName: IGBI MANAGER
+files:
+  - filter:
+      - src/**/*
+      - node_modules/**/*
+mac:
+  category: public.app-category.business
+  icon: src/assets/icon/icon.icns
+win:
+  target: nsis
+  icon: src/assets/icon/icon.ico
+linux:
+  target: AppImage
+  icon: src/assets/icon/icon.png
+electronVersion: 27.3.11

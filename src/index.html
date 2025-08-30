@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IGBI Manager</title>
+    
+    <!-- Import CSS esterni -->
+    <link rel="stylesheet" href="assets/styles/main.css">
+    <link rel="stylesheet" href="assets/styles/modals.css">
+    <link rel="stylesheet" href="assets/styles/components.css">
+    <link rel="stylesheet" href="assets/styles/planners.css">
+    <link rel="stylesheet" href="assets/styles/contacts.css">
+    <link rel="stylesheet" href="assets/styles/reports.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chart.js/3.9.1/chart.min.js"></script>
+</head>
+<body>
+    <div class="titlebar-drag"></div>
+    
+    <div class="header-controls">
+        <button class="header-btn" title="Cambia Tema">
+            🌙 Tema
+        </button>
+        <!-- <button class="header-btn" title="Impostazioni">
+            ⚙️ Impostazioni
+        </button> -->
+    </div>
+    
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="app-logo">
+                    <div class="logo-icon">⚈</div>
+                    <h1 class="logo-text">IGBI Manager</h1>
+                </div>
+                <div class="user-profile">
+                    <div class="user-avatar" id="userAvatar">👤</div>
+                    <div class="user-info">
+                        <div class="user-name" id="userName">Benvenuto</div>
+                        <div class="user-role" id="userRole">XX</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar-nav">
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item active" data-module="welcome">
+                        <a class="nav-link">
+                            <span class="nav-icon">🏠</span>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-module="planner">
+                        <a class="nav-link">
+                            <span class="nav-icon">📅</span>
+                            <span class="nav-text">Pianificatore</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-module="applications">
+                        <a class="nav-link">
+                            <span class="nav-icon">🚀</span>
+                            <span class="nav-text">Applicazioni</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-module="contacts">
+                        <a class="nav-link">
+                            <span class="nav-icon">👥</span>
+                            <span class="nav-text">Contatti</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-module="reports">
+                <a class="nav-link">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-text">Reports</span>
+                </a>
+            </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div class="content-container">
+                <!-- Welcome Module -->
+                <div class="module-content active" id="welcome-content">
+                    <div class="welcome-screen">
+                        <div class="welcome-icon">🎯</div>
+                        <h1 class="welcome-title">Benvenuto</h1>
+                        <p class="welcome-subtitle">
+                           Ricordati di prenderti una pausa ogni tanto!
+                        </p>
+                        
+                        <div class="welcome-cards">
+                            <div class="welcome-card" onclick="navigateToModule('planner')">
+                                <span class="card-icon">📅</span>
+                                <h3 class="card-title">Pianificatore Settimanale</h3>
+                                <p class="card-description">Organizza le tue attività su base settimanale con slot orari personalizzabili</p>
+                            </div>
+                            
+                            <div class="welcome-card" onclick="navigateToModule('applications')">
+                                <span class="card-icon">🚀</span>
+                                <h3 class="card-title">Applicazioni</h3>
+                                <p class="card-description">Accesso rapido a file, programmi e strumenti di lavoro</p>
+                            </div>
+                            
+                            <div class="welcome-card" onclick="navigateToModule('contacts')">
+                                <span class="card-icon">👥</span>
+                                <h3 class="card-title">Rubrica Contatti</h3>
+                                <p class="card-description">Gestisci contatti aziendali e personali in modo organizzato</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module containers -->
+                <div class="module-content" id="planner-content">
+                    <div id="planner-container"></div>
+                </div>
+
+                <div class="module-content" id="applications-content">
+                    <div id="applications-container"></div>
+                </div>
+
+                <div class="module-content" id="contacts-content">
+                    <div id="contacts-container"></div>
+                </div>
+
+            <div class="module-content" id="reports-content">
+                <div id="reports-container"></div>
+            </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Import JavaScript -->
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/components/planner.js"></script>
+    <script src="assets/js/components/applications.js"></script>
+    <script src="assets/js/components/contacts.js"></script>
+    <script src="assets/js/components/reports.js"></script>
+    
+</body>
+</html>

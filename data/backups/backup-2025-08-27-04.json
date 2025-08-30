@@ -1,0 +1,59 @@
+{
+  "config": {
+    "theme": "light",
+    "user": {
+      "name": "Utente",
+      "company": "La Mia Azienda",
+      "role": "Manager"
+    },
+    "modules": {
+      "planner": {
+        "enabled": true,
+        "name": "Pianificatore Settimanale"
+      },
+      "projects": {
+        "enabled": true,
+        "name": "Gestione Progetti"
+      },
+      "contacts": {
+        "enabled": true,
+        "name": "Rubrica Contatti"
+      },
+      "reports": {
+        "enabled": true,
+        "name": "Report & Analytics"
+      },
+      "settings": {
+        "enabled": true,
+        "name": "Impostazioni"
+      }
+    }
+  },
+  "planner": {
+    "workingHours": "standard",
+    "activities": [
+      {
+        "id": 1,
+        "name": "Helpdesk Genialcloud",
+        "icon": "📋",
+        "color": 1
+      }
+    ],
+    "weekData": {
+      "2025-08-25-0-9-10": 1,
+      "2025-08-25-0-11-12": 1,
+      "2025-08-25-0-10-11": 1
+    },
+    "activityCounter": 2
+  },
+  "projects": {
+    "list": [],
+    "counter": 1
+  },
+  "contacts": {
+    "list": [],
+    "counter": 1
+  },
+  "lastSaved": "2025-08-27T02:12:41.218Z",
+  "appVersion": "3.0.0"
+}

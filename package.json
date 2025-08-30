@@ -1,0 +1,49 @@
+{
+  "name": "gestionale-pro",
+  "version": "3.0.0",
+  "description": "Gestionale professionale con pianificatore settimanale e gestione progetti",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "NODE_ENV=development electron .",
+    "build": "electron-builder",
+    "dist": "electron-builder --publish=never",
+    "pack": "electron-builder --dir"
+  },
+  "keywords": [
+    "gestionale",
+    "pianificatore",
+    "progetti",
+    "business",
+    "electron"
+  ],
+  "author": "Gianluigi Bistocchi",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.yourcompany.gestionale-pro",
+    "productName": "IGBI MANAGER",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "node_modules/**/*"
+    ],
+    "mac": {
+      "category": "public.app-category.business",
+      "icon": "src/assets/icon/icon.icns"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "src/assets/icon/icon.ico"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "src/assets/icon/icon.png"
+    }
+  }
+}

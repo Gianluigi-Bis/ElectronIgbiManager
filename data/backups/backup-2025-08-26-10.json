@@ -1,0 +1,37 @@
+{
+  "config": {
+    "theme": "dark",
+    "workingHours": "9-13,14-18",
+    "autoSave": true,
+    "activities": [
+      {
+        "id": 1,
+        "name": "GEDI Elemedia",
+        "icon": "🔧",
+        "color": 1
+      },
+      {
+        "id": 2,
+        "name": "Presidio GPS",
+        "icon": "🛡️",
+        "color": 2
+      },
+      {
+        "id": 3,
+        "name": "Helpdesk Genialcloud",
+        "icon": "💻",
+        "color": 3
+      },
+      {
+        "id": 4,
+        "name": "Ferie",
+        "icon": "🏖️",
+        "color": 4
+      }
+    ]
+  },
+  "weekData": {},
+  "activityCounter": 5,
+  "lastSaved": "2025-08-26T08:39:55.265Z",
+  "appVersion": "1.0.0"
+}

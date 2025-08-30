@@ -1,0 +1,11 @@
+version: 3.0.0
+files:
+  - url: IGBI-MANAGER-3.0.0-arm64-mac.zip
+    sha512: ZqVMwjFHnPrXmA9MwesBZ1Wv3/k6SOVyhETZ+HJ3jK6TzYCnR/YWnl4td8foOlB7+FogIDeLnYVcp+Lq27fxiQ==
+    size: 91858814
+  - url: IGBI-MANAGER-3.0.0-arm64.dmg
+    sha512: nGfTYAjsabopCpg/ma4AjtUljvz5UEHmiixEwJ6Oh15n758r75KuxJUCcCMyewML3NkqvV+mnBpYx1yvC8YsEg==
+    size: 96035786
+path: IGBI-MANAGER-3.0.0-arm64-mac.zip
+sha512: ZqVMwjFHnPrXmA9MwesBZ1Wv3/k6SOVyhETZ+HJ3jK6TzYCnR/YWnl4td8foOlB7+FogIDeLnYVcp+Lq27fxiQ==
+releaseDate: '2025-08-30T13:41:53.926Z'

@@ -1,0 +1,212 @@
+{
+  "config": {
+    "theme": "light",
+    "user": {
+      "name": "IGBI",
+      "company": "La Mia Azienda",
+      "role": "Manager"
+    },
+    "modules": {
+      "planner": {
+        "enabled": true,
+        "name": "Pianificatore Settimanale"
+      },
+      "contacts": {
+        "enabled": true,
+        "name": "Rubrica Contatti"
+      },
+      "settings": {
+        "enabled": true,
+        "name": "Impostazioni"
+      }
+    }
+  },
+  "planner": {
+    "workingHours": "standard",
+    "activities": [
+      {
+        "id": 1,
+        "name": "test",
+        "icon": "👀",
+        "color": 1
+      },
+      {
+        "id": 2,
+        "name": "Helpdesk Genialcloud",
+        "icon": "📋",
+        "color": 1
+      },
+      {
+        "id": 4,
+        "name": "PROGETTO",
+        "icon": "📋",
+        "color": 1
+      },
+      {
+        "id": 5,
+        "name": "ee",
+        "icon": "📋",
+        "color": 1
+      },
+      {
+        "id": 6,
+        "name": "prova",
+        "icon": "📋",
+        "color": 1
+      },
+      {
+        "id": 7,
+        "name": "Task Elemedia",
+        "icon": "📋",
+        "color": 1
+      },
+      {
+        "id": 8,
+        "name": "task pppovfvd",
+        "icon": "📋",
+        "color": 1
+      },
+      {
+        "id": 9,
+        "name": "csdcmsdcmdscl kdsvsd",
+        "icon": "📋",
+        "color": 1
+      },
+      {
+        "id": 10,
+        "name": "dvdsvmkdsvlds",
+        "icon": "📋",
+        "color": 8
+      },
+      {
+        "id": 11,
+        "name": "dckmsdlkvdsvs v",
+        "icon": "📋",
+        "color": 1
+      },
+      {
+        "id": 12,
+        "name": "vdklsmvkldsmvsdvs",
+        "icon": "📋",
+        "color": 1
+      },
+      {
+        "id": 13,
+        "name": "clash royale",
+        "icon": "📋",
+        "color": 3
+      }
+    ],
+    "weekData": {
+      "2025-08-25-0-9-10": 1,
+      "2025-08-25-0-11-12": 1,
+      "2025-08-25-0-10-11": 1,
+      "2025-08-25-0-12-13": 1,
+      "2025-08-25-0-14-15": 2,
+      "2025-08-25-0-15-16": 2,
+      "2025-08-25-0-16-17": 2,
+      "2025-08-25-0-17-18": 2,
+      "2025-08-25-1-9-10": 4,
+      "2025-08-25-1-10-11": 4,
+      "2025-08-25-1-11-12": 12,
+      "2025-08-25-1-12-13": 12,
+      "2025-08-25-1-14-15": 13,
+      "2025-08-25-1-15-16": 13,
+      "2025-08-25-1-16-17": 13,
+      "2025-08-25-1-17-18": 13
+    },
+    "activityCounter": 14,
+    "completionData": {
+      "2025-08-25-0-9-10": true,
+      "2025-08-25-0-10-11": true,
+      "2025-08-25-0-11-12": true,
+      "2025-08-25-0-12-13": false,
+      "2025-08-25-0-14-15": false,
+      "2025-08-25-0-15-16": false,
+      "2025-08-25-0-16-17": false,
+      "2025-08-25-0-17-18": false,
+      "2025-08-25-1-9-10": true,
+      "2025-08-25-1-10-11": true,
+      "2025-08-25-1-11-12": true,
+      "2025-08-25-1-12-13": true,
+      "2025-08-25-1-14-15": false,
+      "2025-08-25-1-15-16": true,
+      "2025-08-25-1-16-17": false,
+      "2025-08-25-1-17-18": true
+    }
+  },
+  "applications": {
+    "quickAccessApps": [
+      {
+        "id": 1,
+        "number": "1",
+        "name": "Credenziali IGBI",
+        "path": "\\\\Solgst-nas\\n\\TEMP\\IGBI\\credenziali.xlsx",
+        "icon": "🔐",
+        "description": "File Excel con credenziali e accessi",
+        "type": "quick",
+        "keyword": "cred"
+      },
+      {
+        "id": 2,
+        "number": "2",
+        "name": "Tickets + Attività",
+        "path": "\\\\Solgst-nas\\n\\TEMP\\IGBI\\tickets+attività.xlsx",
+        "icon": "🎫",
+        "description": "Gestione ticket e attività lavorative",
+        "type": "quick",
+        "keyword": "ticket"
+      },
+      {
+        "id": 3,
+        "number": "3",
+        "name": "Query Ticket Vecchi",
+        "path": "\\\\Solgst-nas\\n\\TEMP\\IGBI\\Query + tips\\cercare tra i ticket vecchi.sql",
+        "icon": "🔍",
+        "description": "Script SQL per cercare nei ticket precedenti",
+        "type": "quick",
+        "keyword": "query"
+      },
+      {
+        "id": 4,
+        "number": "4",
+        "name": "SurroundList Tool",
+        "path": "C:\\Users\\gbistocchi\\Desktop\\SurroundList\\bin\\Debug\\SurroundList.exe",
+        "icon": "📝",
+        "description": "Strumento per gestione liste",
+        "type": "quick",
+        "keyword": "surround"
+      },
+      {
+        "id": 5,
+        "number": "5",
+        "name": "Upgrade Encrypted Fields",
+        "path": "\\\\Solgst-nas\\n\\TEMP\\IGBI\\PROGRAMMI\\UpgradeEncryptedFields.exe",
+        "icon": "🔒",
+        "description": "Tool per upgrade campi crittografati",
+        "type": "quick",
+        "keyword": "encrypt"
+      }
+    ],
+    "customApps": [],
+    "recentApps": [],
+    "appCounter": 6
+  },
+  "contacts": {
+    "list": [
+      {
+        "name": "diego",
+        "email": "gigipokkndc@gmail.com",
+        "phone": "mj4fi3l",
+        "company": "mnxkldwcx",
+        "notes": "dgdg vlk",
+        "modified": "2025-08-29T16:06:14.967Z",
+        "id": 3,
+        "created": "2025-08-29T16:06:14.967Z"
+      }
+    ],
+    "counter": 4
+  },
+  "lastSaved": "2025-08-29T21:05:21.796Z",
+  "appVersion": "3.1.0"
+}

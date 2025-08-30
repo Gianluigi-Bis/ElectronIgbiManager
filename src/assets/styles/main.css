@@ -1,0 +1,407 @@
+/* Main Styles for Gestionale Pro */
+
+:root {
+    /* Apple Design System Colors */
+    --system-background: #ffffff;
+    --system-background-secondary: #f2f2f7;
+    --system-background-tertiary: #ffffff;
+    --system-fill: rgba(120, 120, 128, 0.2);
+    --system-fill-secondary: rgba(120, 120, 128, 0.16);
+    --system-fill-tertiary: rgba(120, 120, 128, 0.12);
+    --system-fill-quaternary: rgba(120, 120, 128, 0.08);
+    --label-primary: #000000;
+    --label-secondary: rgba(60, 60, 67, 0.6);
+    --label-tertiary: rgba(60, 60, 67, 0.3);
+    --separator: rgba(60, 60, 67, 0.29);
+    --link: #007aff;
+    --system-blue: #007aff;
+    --system-green: #34c759;
+    --system-red: #ff3b30;
+    --system-orange: #ff9500;
+    --system-yellow: #ffcc00;
+    --system-purple: #af52de;
+    --system-pink: #ff2d92;
+    --system-indigo: #5856d6;
+    --system-teal: #5ac8fa;
+    --system-gray: #8e8e93;
+    --electron-titlebar-height: 28px;
+    --sidebar-width: 280px;
+    --animation-timing: cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+[data-theme="dark"] {
+    --system-background: #000000;
+    --system-background-secondary: #1c1c1e;
+    --system-background-tertiary: #2c2c2e;
+    --system-fill: rgba(120, 120, 128, 0.36);
+    --system-fill-secondary: rgba(120, 120, 128, 0.32);
+    --system-fill-tertiary: rgba(120, 120, 128, 0.28);
+    --system-fill-quaternary: rgba(120, 120, 128, 0.24);
+    --label-primary: #ffffff;
+    --label-secondary: rgba(235, 235, 245, 0.6);
+    --label-tertiary: rgba(235, 235, 245, 0.3);
+    --separator: rgba(84, 84, 88, 0.6);
+    --system-blue: #0a84ff;
+    --system-green: #30d158;
+    --system-red: #ff453a;
+    --system-orange: #ff9f0a;
+    --system-yellow: #ffd60a;
+    --system-purple: #bf5af2;
+    --system-pink: #ff375f;
+    --system-indigo: #5e5ce6;
+    --system-teal: #64d2ff;
+    --system-gray: #98989d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'SF Pro Display', Roboto, sans-serif;
+    background: var(--system-background);
+    color: var(--label-primary);
+    transition: all 0.3s var(--animation-timing);
+    -webkit-app-region: no-drag;
+    padding-top: var(--electron-titlebar-height);
+    overflow: hidden;
+}
+
+.titlebar-drag {
+    -webkit-app-region: drag;
+    height: var(--electron-titlebar-height);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: var(--system-background);
+    border-bottom: 1px solid var(--separator);
+}
+
+.app-container {
+    display: flex;
+    height: calc(100vh - var(--electron-titlebar-height));
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: var(--sidebar-width);
+    background: var(--system-background-secondary);
+    border-right: 1px solid var(--separator);
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+    -webkit-app-region: no-drag;
+}
+
+.sidebar-header {
+    padding: 24px 20px;
+    border-bottom: 1px solid var(--separator);
+}
+
+.app-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.logo-icon {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, var(--system-blue), var(--system-purple));
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--label-primary);
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: var(--system-fill-quaternary);
+    border-radius: 12px;
+    transition: all 0.2s var(--animation-timing);
+}
+
+.user-profile:hover {
+    background: var(--system-fill-tertiary);
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, var(--system-green), var(--system-teal));
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.user-info {
+    flex: 1;
+}
+
+.user-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--label-primary);
+}
+
+.user-role {
+    font-size: 12px;
+    color: var(--label-secondary);
+}
+
+/* Navigation Styles */
+.sidebar-nav {
+    flex: 1;
+    padding: 20px 0;
+    overflow-y: auto;
+}
+
+.nav-menu {
+    list-style: none;
+}
+
+.nav-item {
+    margin: 2px 16px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    text-decoration: none;
+    color: var(--label-secondary);
+    border-radius: 10px;
+    transition: all 0.2s var(--animation-timing);
+    cursor: pointer;
+}
+
+.nav-link:hover {
+    background: var(--system-fill-quaternary);
+    color: var(--label-primary);
+}
+
+.nav-item.active .nav-link {
+    background: var(--system-blue);
+    color: white;
+}
+
+.nav-icon {
+    font-size: 16px;
+    width: 20px;
+    text-align: center;
+}
+
+.nav-text {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Main Content Area */
+.main-content {
+    flex: 1;
+    background: var(--system-background);
+    overflow: hidden;
+}
+
+.content-container {
+    height: 100%;
+    overflow-y: auto;
+    padding: 0;
+}
+
+.module-content {
+    display: none;
+    height: 100%;
+    animation: fadeIn 0.3s var(--animation-timing);
+}
+
+.module-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Welcome Screen */
+.welcome-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, var(--system-background) 0%, var(--system-background-secondary) 100%);
+}
+
+.welcome-icon {
+    font-size: 80px;
+    margin-bottom: 24px;
+    background: linear-gradient(135deg, var(--system-blue), var(--system-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.welcome-title {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--label-primary);
+    letter-spacing: -0.02em;
+}
+
+.welcome-subtitle {
+    font-size: 20px;
+    color: var(--label-secondary);
+    margin-bottom: 40px;
+    max-width: 600px;
+    line-height: 1.4;
+}
+
+.welcome-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    max-width: 900px;
+    width: 100%;
+}
+
+.welcome-card {
+    background: var(--system-background-tertiary);
+    border: 1px solid var(--separator);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: left;
+    transition: all 0.3s var(--animation-timing);
+    cursor: pointer;
+}
+
+.welcome-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border-color: var(--system-blue);
+}
+
+[data-theme="dark"] .welcome-card:hover {
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.card-icon {
+    font-size: 32px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--label-primary);
+}
+
+.card-description {
+    font-size: 14px;
+    color: var(--label-secondary);
+    line-height: 1.4;
+}
+
+.header-controls {
+    position: fixed;
+    top: 40px; /* Cambiato da 6px a 40px */
+    right: 20px;
+    display: flex;
+    gap: 8px;
+    z-index: 1001;
+}
+
+/* Specifico per macOS */
+@media (platform: macOS) {
+    .header-controls {
+        top: 50px; /* Ancora più in basso su Mac */
+    }
+}
+
+/* Alternative: media query basata su webkit per Safari/Mac */
+@supports (-webkit-appearance: none) {
+    .header-controls {
+        top: 45px;
+    }
+}
+.header-btn {
+    background: var(--system-fill-quaternary);
+    border: 1px solid var(--separator);
+    color: var(--label-primary);
+    padding: 4px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 11px;
+    transition: all 0.2s var(--animation-timing);
+    backdrop-filter: blur(10px);
+    -webkit-app-region: no-drag;
+}
+
+.header-btn:hover {
+    background: var(--system-fill-tertiary);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        transform: translateX(-100%);
+        position: fixed;
+        height: 100%;
+        z-index: 1000;
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    .welcome-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--system-gray);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--label-secondary);
+}

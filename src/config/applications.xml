@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<applications>
+    <application id="1" number="1">
+        <name>Credenziali IGBI</name>
+        <path>\\Solgst-nas\n\TEMP\IGBI\credenziali.xlsx</path>
+        <icon>🔐</icon>
+        <description>File Excel con credenziali e accessi</description>
+    </application>
+    
+    <application id="2" number="2">
+        <name>Tickets + Attività</name>
+        <path>\\Solgst-nas\n\TEMP\IGBI\tickets+attività.xlsx</path>
+        <icon>🎫</icon>
+        <description>Gestione ticket e attività lavorative</description>
+    </application>
+    
+    <application id="3" number="3">
+        <name>Query Ticket Vecchi</name>
+        <path>\\Solgst-nas\n\TEMP\IGBI\Query + tips\cercare tra i ticket vecchi.sql</path>
+        <icon>🔍</icon>
+        <description>Script SQL per cercare nei ticket precedenti</description>
+    </application>
+    
+    <application id="4" number="4">
+        <name>SurroundList Tool</name>
+        <path>C:\Users\gbistocchi\Desktop\SurroundList\bin\Debug\SurroundList.exe</path>
+        <icon>📝</icon>
+        <description>Strumento per gestione liste</description>
+    </application>
+    
+    <application id="5" number="5">
+        <name>Upgrade Encrypted Fields</name>
+        <path>\\Solgst-nas\n\TEMP\IGBI\PROGRAMMI\UpgradeEncryptedFields.exe</path>
+        <icon>🔒</icon>
+        <description>Tool per upgrade campi crittografati</description>
+    </application>
+    
+    <application id="6" number="6">
+        <name>Google Chrome</name>
+        <path>Google Chrome</path>
+        <icon>🌐</icon>
+        <description>Browser web Google Chrome</description>
+    </application>
+</applications>

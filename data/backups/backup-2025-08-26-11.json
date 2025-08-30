@@ -1,0 +1,12 @@
+{
+  "config": {
+    "theme": "dark",
+    "workingHours": "standard",
+    "autoSave": true,
+    "activities": []
+  },
+  "weekData": {},
+  "activityCounter": 1,
+  "lastSaved": "2025-08-26T09:00:00.179Z",
+  "appVersion": "2.0.0"
+}

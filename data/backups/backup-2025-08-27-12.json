@@ -1,0 +1,48 @@
+{
+  "config": {
+    "theme": "dark",
+    "user": {
+      "name": "Utente",
+      "company": "La Mia Azienda",
+      "role": "Manager"
+    },
+    "modules": {
+      "planner": {
+        "enabled": true,
+        "name": "Pianificatore Settimanale"
+      },
+      "projects": {
+        "enabled": true,
+        "name": "Gestione Progetti"
+      },
+      "contacts": {
+        "enabled": true,
+        "name": "Rubrica Contatti"
+      },
+      "reports": {
+        "enabled": true,
+        "name": "Report & Analytics"
+      },
+      "settings": {
+        "enabled": true,
+        "name": "Impostazioni"
+      }
+    }
+  },
+  "planner": {
+    "workingHours": "standard",
+    "activities": [],
+    "weekData": {},
+    "activityCounter": 1
+  },
+  "projects": {
+    "list": [],
+    "counter": 1
+  },
+  "contacts": {
+    "list": [],
+    "counter": 1
+  },
+  "lastSaved": "2025-08-27T10:00:14.427Z",
+  "appVersion": "3.0.0"
+}
